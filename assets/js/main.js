@@ -107,7 +107,7 @@ function sendEmail() {
 
 function viewResume() {
   window.open(
-    "https://drive.google.com/file/d/10IAdFoHPvZ8XpusnySysCIbBGM-_ly9Q/view?usp=sharing",
+    "https://drive.google.com/file/d/1PW9X5DowvgdMMaBBhfsM-j-WMYImirqU/view?usp=sharing",
     "_blank"
   );
 }
